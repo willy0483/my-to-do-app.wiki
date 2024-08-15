@@ -1,4 +1,4 @@
-# Task Management Application
+# Task Manager
 
 ## On load 
    -`retrieve data`
